@@ -1,0 +1,6 @@
+name: VillagerReroll
+version: 1.0
+main: com.eduproxx.villagerreroll.VillagerReroll
+api-version: '1.21'
+author: EDUPROXX29
+description: Actualiza los tradeos de un aldeano manteniendo su profesión y nivel (Shift + clic derecho).
